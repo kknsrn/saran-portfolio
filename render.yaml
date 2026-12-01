@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: saran-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - fromGroup: mern-db # env group holding MONGO_URI
+      - key: ADMIN_KEY # read contact messages: GET /api/messages with "Authorization: Bearer <ADMIN_KEY>"
+        generateValue: true
