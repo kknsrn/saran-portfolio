@@ -2,7 +2,7 @@
 
 Personal portfolio built with the MERN stack: a dark, animated React front end and an Express + MongoDB API.
 
-**🔗 Live:** _coming soon_
+**🔗 Live:** https://saran-portfolio-zros.onrender.com
 
 ## Features
 
