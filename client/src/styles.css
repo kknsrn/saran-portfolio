@@ -164,6 +164,7 @@ p { margin: 0; }
 
 /* ---------- skills ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+.skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .skill-card { padding: 1.5rem; }
 .skill-card h3 { font-size: 1.1rem; margin-bottom: 1rem; }
 .skill-items { display: flex; flex-wrap: wrap; gap: 0.5rem; }

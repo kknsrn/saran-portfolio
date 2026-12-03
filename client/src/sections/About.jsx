@@ -1,10 +1,10 @@
 import Reveal, { SectionTitle } from '../components/Reveal';
 
-const MARQUEE = ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Redux Toolkit', 'Socket.io', 'Jest', 'JWT', 'GitHub Actions', 'Framer Motion', 'Vite'];
+const MARQUEE = ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Redux Toolkit', 'Socket.io', 'Jest', 'JUnit 5', 'Mockito', 'SonarQube', 'JWT', 'GitHub Actions', 'Framer Motion', 'Vite'];
 
 const PILLARS = [
   ['⚡', 'Performance first', 'Lean bundles, memoised rendering and server-side work where it belongs.'],
-  ['🧪', 'Tested & typed', 'TypeScript, Jest and Supertest — every project ships with CI on GitHub Actions.'],
+  ['🧪', 'Tested & typed', 'Jest, React Testing Library, JUnit 5 and Mockito, with SonarQube quality gates and CI on GitHub Actions.'],
   ['🔐', 'Secure by default', 'JWT auth, role-based access, validation with Zod, rate limiting and Helmet.'],
   ['🚀', 'Ships to prod', 'From MongoDB schema to a live URL — I own the whole delivery.'],
 ];

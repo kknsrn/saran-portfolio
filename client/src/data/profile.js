@@ -25,7 +25,9 @@ export const EXPERIENCE = [
     points: [
       'Delivered scalable React apps for Walmart, Starbucks and Future Generali with modular, reusable components.',
       'Simplified complex state with Redux and Context API, stabilising data flows across modules.',
-      'Integrated REST APIs and improved reliability with Jest + React Testing Library.',
+      'Integrated REST APIs with Spring Boot and MongoDB-backed services.',
+      'Wrote unit, integration and functional tests with React Testing Library, Jest, JUnit 5 and Mockito, raising coverage to 70%+.',
+      'Ran automated test suites on HyperExecute in CI and used SonarQube quality gates for static code analysis.',
       'Built responsive layouts with CSS3, Flexbox, Grid and SASS in an agile team.',
     ],
     clients: ['Walmart', 'Starbucks', 'Future Generali'],
@@ -46,9 +48,10 @@ export const EXPERIENCE = [
 
 export const SKILLS = [
   { group: 'Frontend', items: ['React', 'TypeScript', 'JavaScript (ES6+)', 'Redux Toolkit', 'RTK Query', 'Context API', 'HTML5', 'CSS3 / SASS', 'Framer Motion', 'Vite'] },
-  { group: 'Backend', items: ['Node.js', 'Express', 'REST APIs', 'Socket.io', 'JWT Auth', 'RBAC', 'Zod'] },
+  { group: 'Backend', items: ['Node.js', 'Express', 'Java (Spring Boot)', 'REST APIs', 'Socket.io', 'JWT Auth', 'RBAC', 'Zod'] },
   { group: 'Database', items: ['MongoDB', 'Mongoose', 'Aggregation pipelines', 'Indexing'] },
-  { group: 'Testing & DevOps', items: ['Jest', 'React Testing Library', 'Supertest', 'Vitest', 'GitHub Actions', 'Render', 'MongoDB Atlas', 'Git'] },
+  { group: 'Testing & Quality', items: ['Jest', 'React Testing Library', 'JUnit 5', 'Mockito', 'Supertest', 'Vitest', 'SonarQube', 'HyperExecute'] },
+  { group: 'DevOps & Tools', items: ['GitHub Actions', 'Render', 'MongoDB Atlas', 'Git'] },
 ];
 
 // Fallback used if the API is asleep/unreachable, so the page never renders empty
